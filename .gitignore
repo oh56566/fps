@@ -1,0 +1,17 @@
+# Unreal Engine
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Visual Studio
+.vs/
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+
+# OS
+.DS_Store
+Thumbs.db
